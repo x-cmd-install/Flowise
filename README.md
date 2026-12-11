@@ -39,7 +39,7 @@ Total: **391,608** lines of code across **1858** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 55,613 · **Forks**: 25,084 · **Open issues**: 2,665 · **Contributors**: 326
+- **Stars**: 55,611 · **Forks**: 25,079 · **Open issues**: 2,665 · **Contributors**: 326
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **391,608** lines of code across **1858** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 2 | 31 | 93 | 8 | 40 | 34 |
-| 360d | 2025-12-15 | 6 | 357 | 240 | 108 | 132 | 363 |
-| last720d | 2024-12-20 | 26 | 827 | 305 | 654 | 435 | 877 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 2 | 31 | 91 | 8 | 36 | 34 |
+| 360d | 2025-12-16 | 6 | 356 | 239 | 106 | 131 | 363 |
+| last720d | 2024-12-21 | 26 | 827 | 305 | 654 | 435 | 876 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for Flowise lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:43:12Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:06:28Z._
