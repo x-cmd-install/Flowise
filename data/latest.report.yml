@@ -7,7 +7,7 @@ about:
   latestVersion: "flowise@3.1.4"
   latestRelease: "flowise@3.1.4"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:48:08Z
+  collectedAt: 2027-01-02T07:21:17Z
 timeline:
   created: 2023-03-31
   lastCommit: 2026-08-13
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 55636
   watcher: 391
-  fork: 25053
+  fork: 25049
   release: 85
   contributor: 326
   pullRequest: 2770
@@ -35,7 +35,7 @@ language:
 totalBytes: 14205469
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -51,7 +51,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -59,15 +59,15 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 1
     mergedPR: 20
-    openPR: 52
+    openPR: 50
     closedIssue: 5
     openIssue: 22
     commit: 23
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 6
     mergedPR: 351
     openPR: 239
@@ -75,13 +75,13 @@ recent:
     openIssue: 123
     commit: 360
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 25
-    mergedPR: 804
+    mergedPR: 803
     openPR: 303
-    closedIssue: 620
+    closedIssue: 618
     openIssue: 418
-    commit: 850
+    commit: 848
 total:
   release: 85
   mergedPR: 1819
@@ -91,7 +91,7 @@ total:
   commit: 3634
 ---
 path: /home/runner/.x-repo/github.com/FlowiseAI/Flowise
-collectedAt: 2027-01-01T07:48:20Z
+collectedAt: 2027-01-02T07:21:31Z
 loc:
   TypeScript:
     code: 161774
